@@ -6,6 +6,16 @@ A responsive personal portfolio website developed to showcase my technical skill
 
 This portfolio provides an interactive platform for presenting my profile and development experience. It includes a portfolio guide avatar that interacts with visitors and introduces different sections of the website.
 
+## Website Preview
+
+### Home
+![Home Page](screenshots/home.png)
+
+### About and Skills
+![About and Skills](screenshots/about.png)
+
+### Projects
+![Projects](screenshots/projects.png)
 ## Features
 
 - Responsive personal portfolio website.
