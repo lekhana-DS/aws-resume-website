@@ -9,7 +9,7 @@ This portfolio provides an interactive platform for presenting my profile and de
 ## Website Preview
 
 ### Home
-![Home Page](screenshots/home.png)
+![Home Page](screenshots/HOME_PAGE2.png)
 
 ### About and Skills
 ![About and Skills](screenshots/about.png)
