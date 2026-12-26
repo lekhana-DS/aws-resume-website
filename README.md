@@ -1,3 +1,4 @@
+
 # Personal Portfolio Website
 
 A responsive personal portfolio website developed to showcase my technical skills, educational background, projects, and professional journey.
@@ -16,14 +17,15 @@ This portfolio provides an interactive platform for presenting my profile and de
 
 ### Projects
 ![Projects](screenshots/projects.png)
+
 ## Features
 
-- Responsive personal portfolio website.
-- Interactive portfolio guide avatar.
-- Dynamic contextual messages based on website sections.
-- Dedicated sections for profile, skills, education, and projects.
-- Clean and user-friendly interface.
-- Cloud-based hosting using AWS.
+- Responsive personal portfolio website
+- Interactive portfolio guide avatar
+- Dynamic contextual messages based on website sections
+- Dedicated sections for profile, skills, education, and projects
+- Clean and user-friendly interface
+- Cloud-based hosting using AWS
 
 ## Technologies Used
 
@@ -36,22 +38,27 @@ This portfolio provides an interactive platform for presenting my profile and de
 
 ## AWS Architecture
 
-The website is hosted as a static website using Amazon S3 and distributed through Amazon CloudFront for secure and efficient content delivery.
+The website is hosted using Amazon S3 and distributed through Amazon CloudFront for reliable and efficient content delivery.
 
 ## Project Structure
 
 ```text
-resume-website/
+aws-resume-website/
+├── image/
+├── screenshots/
+│   ├── HOME_PAGE2.png
+│   ├── aboutme.png
+│   └── projects.png
 ├── index.html
 ├── style.css
 ├── script.js
-├── avatar.png
+├── LICENSE
 └── README.md
 ```
 
 ## Live Website
 
-Add your deployed website URL here.
+[Visit My Portfolio](https://d1wfibf3zi7n6v.cloudfront.net)
 
 ## Learning Outcomes
 
@@ -63,7 +70,7 @@ Add your deployed website URL here.
 
 ## Author
 
-Lekhana D S
+**Lekhana D S**
 
-[GitHub](https://github.com/lekhana-DS)  
-[LinkedIn](https://www.linkedin.com/in/lekhanaDS)
+- GitHub: [lekhana-DS](https://github.com/lekhana-DS)
+- LinkedIn: [lekhanaDS](https://www.linkedin.com/in/lekhanaDS)
